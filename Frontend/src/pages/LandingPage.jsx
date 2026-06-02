@@ -87,6 +87,8 @@ function DemoModal({ onClose }) {
                                 src={`https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`}
                                 alt="Video Thumbnail"
                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                loading="lazy"
+                                decoding="async"
                             />
                             {/* Overlay Gradient */}
                             <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300" />
@@ -282,7 +284,7 @@ export default function LandingPage() {
                     <div className="flex justify-between items-center h-16">
                         {/* Logo */}
                         <div className="flex items-center gap-2 cursor-pointer" onClick={() => navigate('/')}>
-                            <img src="/favicon.png" alt="H" className="w-8 h-8 object-contain" />
+                            <img src="/favicon.png" alt="H" className="w-8 h-8 object-contain" loading="lazy" decoding="async" />
                             <span className="font-black text-2xl tracking-tighter text-emerald-900 italic uppercase">HelpDesk.ai</span>
                         </div>
 
@@ -829,7 +831,7 @@ export default function LandingPage() {
                         {/* Brand Column */}
                         <div className="col-span-2 md:col-span-1">
                             <div className="flex items-center gap-2 mb-4">
-                                <img src="/favicon.png" alt="H" className="w-8 h-8 object-contain" />
+                                <img src="/favicon.png" alt="H" className="w-8 h-8 object-contain" loading="lazy" decoding="async" />
                                 <span className="font-black text-lg text-white italic uppercase">HelpDesk.ai</span>
                             </div>
                             <p className="text-white/50 text-sm leading-relaxed mb-4">

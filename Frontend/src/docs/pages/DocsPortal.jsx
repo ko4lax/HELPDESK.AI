@@ -90,7 +90,7 @@ const DocsPortal = () => {
                 <div className="max-w-[1100px] mx-auto px-4 md:px-6 h-16 flex items-center justify-between">
                     <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigate('/')}>
                         <div className="flex items-center justify-center">
-                            <img src="/favicon.png" alt="HELPDESK.AI Logo" className="w-7 h-7 object-contain" />
+                            <img src="/favicon.png" alt="HELPDESK.AI Logo" className="w-7 h-7 object-contain" loading="lazy" decoding="async" />
                         </div>
                         <div className="flex items-baseline gap-2">
                             <h1 className="text-xl font-black tracking-tighter text-gray-900 italic">HELPDESK.AI</h1>
